@@ -1,0 +1,6 @@
+ID,firstName,lastName,nationality,birthDate,biography,email,isActive
+11111111-1111-1111-1111-111111111111,J.K.,Rowling,British,1965-07-31,Author of Harry Potter series,jkrowling@mail.com,true
+22222222-2222-2222-2222-222222222222,George,Orwell,British,1903-06-25,Author of 1984 and Animal Farm,orwell@mail.com,true
+33333333-3333-3333-3333-333333333333,Chetan,Bhagat,Indian,1974-04-22,Indian fiction writer,chetan@mail.com,true
+44444444-4444-4444-4444-444444444444,Dan,Brown,American,1964-06-22,Author of thriller novels,danbrown@mail.com,true
+55555555-5555-5555-5555-555555555555,Ruskin,Bond,Indian,1934-05-19,Famous Indian author,ruskin@mail.com,true

@@ -1,0 +1,32 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Jun 11 2026 22:13:57 GMT+0530 (India Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/odata/v4/catalog/",
+    "appName": "bookshopui",
+    "appTitle": "Library Management System",
+    "appDescription": "Library Management System using SAP CAP and SAP Fiori Elements",
+    "appNamespace": "com.library",
+    "ui5Theme": "sap_horizon_dark",
+    "ui5Version": "1.149.0",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.26.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Books"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "None"
+      }
+    ],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/bookshopui/webapp/index.html"
+  }
+}

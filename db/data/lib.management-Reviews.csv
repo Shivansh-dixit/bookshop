@@ -1,0 +1,6 @@
+ID,book_ID,member_ID,rating,comment,reviewDate
+11111111-aaaa-bbbb-cccc-111111111111,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,66666666-6666-6666-6666-666666666666,5,Excellent fantasy book,2026-03-05
+22222222-aaaa-bbbb-cccc-222222222222,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,77777777-7777-7777-7777-777777777777,4,Very thought provoking,2026-03-06
+33333333-aaaa-bbbb-cccc-333333333333,cccccccc-cccc-cccc-cccc-cccccccccccc,88888888-8888-8888-8888-888888888888,4,Relatable student life,2026-03-07
+44444444-aaaa-bbbb-cccc-444444444444,dddddddd-dddd-dddd-dddd-dddddddddddd,99999999-9999-9999-9999-999999999999,5,Amazing thriller,2026-03-08
+55555555-aaaa-bbbb-cccc-555555555555,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee,4,Simple and heart touching,2026-03-09

@@ -1,0 +1,6 @@
+code,name,description,isActive
+FIC,Fiction,Fictional stories,true
+FAN,Fantasy,Fantasy novels,true
+THR,Thriller,Suspense and thriller books,true
+SCI,Science,Scientific literature,true
+BIO,Biography,Life stories,true

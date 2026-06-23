@@ -1,0 +1,6 @@
+ID,title,isbn,pages,price,publishedDate,language,edition,totalCopies,availableCopies,rating,summary,author_ID,genre_code
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Harry Potter and the Philosopher Stone,9780747532699,350,499.00,1997-06-26,English,1,10,0,5,Fantasy adventure novel,11111111-1111-1111-1111-111111111111,FAN
+bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,1984,9780451524935,328,399.00,1949-06-08,English,1,8,2,4,Dystopian fiction novel,22222222-2222-2222-2222-222222222222,FIC
+cccccccc-cccc-cccc-cccc-cccccccccccc,Five Point Someone,9788129135490,270,299.00,2004-01-01,English,2,12,10,4,College life story,33333333-3333-3333-3333-333333333333,FIC
+dddddddd-dddd-dddd-dddd-dddddddddddd,The Da Vinci Code,9780307474278,454,599.00,2003-03-18,English,1,9,6,5,Thriller mystery novel,44444444-4444-4444-4444-444444444444,THR
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,The Blue Umbrella,9780143332244,180,199.00,1980-01-01,English,1,7,2,3,Children story book,55555555-5555-5555-5555-555555555555,FIC

@@ -1,0 +1,6 @@
+ID,memberNumber,firstName,lastName,email,phone,address,joinDate,memberType,maxBooks,isActive
+66666666-6666-6666-6666-666666666666,M001,Rahul,Sharma,rahul@gmail.com,9876543210,Delhi,2026-01-10,Student,3,true
+77777777-7777-7777-7777-777777777777,M002,Priya,Verma,priya@gmail.com,9876501234,Noida,2026-01-15,Premium,5,true
+88888888-8888-8888-8888-888888888888,M003,Aman,Singh,aman@gmail.com,9876511111,Gurgaon,2026-02-01,Student,3,true
+99999999-9999-9999-9999-999999999999,M004,Neha,Gupta,neha@gmail.com,9876522222,Bangalore,2026-02-20,Premium,5,true
+aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee,M005,Rohit,Kumar,rohit@gmail.com,9876533333,Pune,2026-03-01,Regular,2,true
